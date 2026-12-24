@@ -11,7 +11,7 @@
 
 <br><br>
 
-<img src="assets/portrait.svg" width="360" alt="dot-matrix portrait" />
+<img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/portrait.svg" width="360" alt="dot-matrix portrait" />
 
 </div>
 
@@ -45,9 +45,9 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 **How I rate myself**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-  <img src="assets/radar-dark.svg" width="380" alt="skill radar">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-dark.svg" width="380" alt="skill radar">
 </picture>
 
 </td>
@@ -56,9 +56,9 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 **What my repos actually say**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-langs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-  <img src="assets/radar-langs-dark.svg" width="380" alt="language radar">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-langs-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/radar-langs-dark.svg" width="380" alt="language radar">
 </picture>
 
 </td>
@@ -67,7 +67,7 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 
 <div align="center">
 
-<img src="assets/metrics.isocalendar.svg" alt="contribution calendar" />
+<img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/metrics.isocalendar.svg" alt="contribution calendar" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/output/snake-dark.svg">
@@ -78,9 +78,9 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
-  <img src="assets/card-stats-dark.svg" width="460" alt="stats">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-stats-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-stats-dark.svg" width="460" alt="stats">
 </picture>
 
 </div>
@@ -92,18 +92,18 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 <td width="50%">
 <a href="https://github.com/ShivamZenith/twiggy-genie">
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-twiggy-genie-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-twiggy-genie-light.svg">
-  <img src="assets/card-twiggy-genie-dark.svg" width="460" alt="Twiggy Genie">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-twiggy-genie-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-twiggy-genie-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-twiggy-genie-dark.svg" width="460" alt="Twiggy Genie">
 </picture>
 </a>
 </td>
 <td width="50%">
 <a href="https://github.com/ShivamZenith/Machine-Learning-for-Predictive-Analysis">
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Machine-Learning-for-Predictive-Analysis-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-Machine-Learning-for-Predictive-Analysis-light.svg">
-  <img src="assets/card-Machine-Learning-for-Predictive-Analysis-dark.svg" width="460" alt="Machine Learning for Predictive Analysis">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Machine-Learning-for-Predictive-Analysis-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Machine-Learning-for-Predictive-Analysis-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Machine-Learning-for-Predictive-Analysis-dark.svg" width="460" alt="Machine Learning for Predictive Analysis">
 </picture>
 </a>
 </td>
@@ -112,18 +112,18 @@ Hi, I'm **Shivam** — a Computer Science undergrad who likes taking a rough ide
 <td width="50%">
 <a href="https://github.com/ShivamZenith/OnlineVotingSystem">
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-OnlineVotingSystem-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-OnlineVotingSystem-light.svg">
-  <img src="assets/card-OnlineVotingSystem-dark.svg" width="460" alt="Online Voting System">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-OnlineVotingSystem-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-OnlineVotingSystem-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-OnlineVotingSystem-dark.svg" width="460" alt="Online Voting System">
 </picture>
 </a>
 </td>
 <td width="50%">
 <a href="https://github.com/ShivamZenith/Electricity-Billing-System">
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Electricity-Billing-System-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-Electricity-Billing-System-light.svg">
-  <img src="assets/card-Electricity-Billing-System-dark.svg" width="460" alt="Electricity Billing System">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Electricity-Billing-System-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Electricity-Billing-System-light.svg">
+  <img src="https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/main/assets/card-Electricity-Billing-System-dark.svg" width="460" alt="Electricity Billing System">
 </picture>
 </a>
 </td>
