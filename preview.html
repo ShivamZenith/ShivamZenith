@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>profile preview — dark & light</title>
+<style>
+  :root { font-family: "JetBrains Mono", Consolas, monospace; }
+  body { margin: 0; background: #010409; color: #c9d1d9; }
+  header { padding: 20px 24px; border-bottom: 1px solid #30363d; }
+  header h1 { margin: 0 0 4px; font-size: 18px; }
+  header p { margin: 0; color: #8b949e; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .pane { padding: 28px; }
+  .pane.dark  { background: #0d1117; }
+  .pane.light { background: #ffffff; color: #1f2328; }
+  .pane h2 { font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
+             color: #39d353; margin: 0 0 18px; }
+  .asset { margin: 0 0 26px; }
+  .asset .cap { font-size: 11px; color: #8b949e; margin-bottom: 6px; }
+  .pane.light .asset .cap { color: #656d76; }
+  img { max-width: 100%; display: block; }
+  .row { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+  .row img { max-width: 48%; }
+  button { background: #238636; color: #fff; border: 0; border-radius: 6px;
+           padding: 8px 14px; font: inherit; cursor: pointer; }
+  button:hover { background: #2ea043; }
+  .missing { font-size: 12px; color: #6e7681; border: 1px dashed #30363d;
+             padding: 14px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>profile preview</h1>
+  <p>Every generated asset, once on a dark card and once on a light one — exactly how GitHub renders them.
+     <button onclick="replay()">↻ replay the load-in</button></p>
+</header>
+
+<div class="grid" id="grid"></div>
+
+<script>
+// each asset: [caption, darkFile, lightFile]  (lightFile null => same file both sides)
+const ASSETS = [
+  ["Portrait",            "assets/portrait-dark.svg",       "assets/portrait-light.svg"],
+  ["Portrait (colour)",   "assets/portrait.svg",            "assets/portrait.svg"],
+  ["Skill radar",         "assets/radar-dark.svg",          "assets/radar-light.svg"],
+  ["Language radar",      "assets/radar-langs-dark.svg",    "assets/radar-langs-light.svg"],
+  ["Stat card",           "assets/card-stats-dark.svg",     "assets/card-stats-light.svg"],
+  ["Isometric calendar",  "assets/metrics.isocalendar.svg", null],
+  ["Snake",               "https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/output/snake-dark.svg",
+                          "https://raw.githubusercontent.com/ShivamZenith/ShivamZenith/output/snake-light.svg"],
+];
+
+function paneHTML(theme) {
+  let html = `<div class="pane ${theme}"><h2>${theme} theme</h2>`;
+  for (const [cap, dark, light] of ASSETS) {
+    const src = theme === "dark" ? dark : (light || dark);
+    html += `<div class="asset"><div class="cap">${cap}</div>` +
+            `<img src="${src}" alt="${cap}" ` +
+            `onerror="this.replaceWith(Object.assign(document.createElement('div'),` +
+            `{className:'missing',textContent:'not generated yet: ${src}'}))"></div>`;
+  }
+  return html + `</div>`;
+}
+
+function render() {
+  document.getElementById("grid").innerHTML = paneHTML("dark") + paneHTML("light");
+}
+function replay() { render(); }   // re-requesting the SVGs re-runs their load animations
+render();
+</script>
+</body>
+</html>

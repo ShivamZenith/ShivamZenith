@@ -1,0 +1,21 @@
+{
+  "_comment": "repo = the EXACT repo name on github.com/ShivamZenith. description overrides GitHub's. Edit these pitches anytime and rerun the radar workflow to refresh. Pick four.",
+  "projects": [
+    {
+      "repo": "twiggy-genie",
+      "description": "Order food from any AI assistant over MCP — a commerce backend, an MCP server and a web agent. Built for the India AI Open."
+    },
+    {
+      "repo": "Machine-Learning-for-Predictive-Analysis",
+      "description": "Machine-learning models for predictive analysis — data prep, training and evaluation on real-world data."
+    },
+    {
+      "repo": "OnlineVotingSystem",
+      "description": "A web-based online voting application — manage candidates, cast votes and tally results."
+    },
+    {
+      "repo": "Electricity-Billing-System",
+      "description": "An electricity billing application for managing customers, readings and generated bills."
+    }
+  ]
+}

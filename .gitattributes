@@ -1,0 +1,12 @@
+# Boring, load-bearing. The Actions runners are Linux; a Windows CRLF line
+# ending at the end of a shell command becomes part of the command and you get
+# "command not found" inside a run: block. This forces LF so that never happens.
+* text=auto eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.svg  -text
+*.png  binary
+*.jpg  binary

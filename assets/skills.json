@@ -1,0 +1,12 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    { "label": "JavaScript",   "value": 80 },
+    { "label": "React",        "value": 78 },
+    { "label": "Node / APIs",  "value": 72 },
+    { "label": "Python",       "value": 75 },
+    { "label": "AI / ML",      "value": 68 },
+    { "label": "Databases",    "value": 70 },
+    { "label": "DSA",          "value": 66 }
+  ]
+}
